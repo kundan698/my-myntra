@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss";
+*{
+   font-family: "Poppins", serif;
+}
+body{
+  
+  font-family: "Poppins", serif;
+
+}
+.ul_items li a {
+   color: #282c3f;
+   font-size: 13px;
+   font-weight: 600;
+   letter-spacing: 0.5px;
+   text-transform: uppercase;
+   padding-top: 8px;
+   
+}
+.lines{
+    position: absolute;
+    height: 3px;
+    width: 80px;
+    left: -18px;
+    background-color: #e7094fcc;
+    top: 53px;
+    z-index: 99999;
+    transform: scale(0);
+}
+.ul_items li:hover .lines{
+    transform: scale(1) !important;
+}
+.lines3{
+    position: absolute;
+    height: 3px;
+    width: 80px;
+    left: 370px;
+    background-color: #e89309cc;
+    top: 73px;
+    z-index: 99999;
+    transform: scale(0);
+}
+.ul_items li:hover .lines3{
+    transform: scale(1) !important;
+}
+.lines4{
+    position: absolute;
+    height: 3px;
+    width: 80px;
+    left: 440px;
+    background-color: #e80979cc;
+    top: 75px;
+    z-index: 99999;
+    transform: scale(0);
+}
+.ul_items li:hover .lines4{
+    transform: scale(1) !important;
+}
+
+.lines1{
+    position: absolute;
+    height: 3px;
+    width: 80px;
+    left: -15px;
+    background-color: #e10bd0cc;
+    top: 54px;
+    z-index: 99999;
+    transform: scale(0);
+}
+.ul_items li:hover .lines1{
+    transform: scale(1) !important;
+}
+.ul_items li:hover #menus{
+    transform: scale(1);
+}
+
+#menus{
+     transform: scale(0);
+}
+
+.megamenu{
+    position:fixed;
+    height: 300px;
+    width: 1100px;
+    background-color: rgb(105, 85, 85);
+    top: 62px;
+    left: 160px;
+    z-index:99999;
+}
+.ltr{
+     letter-spacing: 0px;
+}
+.new{
+     position: absolute;
+     letter-spacing: 1px;
+     
+}
+.sign{
+     background: url('https://assets.myntassets.com/f_webp,dpr_1.5,q_60,w_400,c_limit,fl_progressive/assets/images/2023/10/30/b7eb4f88-4a93-4b68-beac-982d29be81671698648116564-Flat_500--1-.jpg');
+     background-size: cover;
+     width: 100%;
+     background-repeat: no-repeat;
+     height: 110px;
+     background-position: center;
+}
+.profile{
+     position: absolute;
+    
+     width: 270px;
+     top: 55px;
+     left: -80px;
+     background-color: white;
+    
+     border-radius: 0px 0px 4px 4px;
+     transform: scale(0);
+}
+.pro{
+     transform: scale(0);
+}
+
+.mypro:hover .pro{
+     transform: scale(1);
+}
+ .mypro:hover .profile{
+     transform: scale(1);
+ }
+ .list:hover{
+      font-weight: 600;
+ }
+ .rates{
+     position: absolute;
+     background: linear-gradient(#f5f3f3b0,#ffffffb5);
+     bottom: 90px;
+     left: 10px;
+     height: 25px;
+     border-radius: 4px;
+     width: 70px;
+ }
+ 
+ .uniques{
+     transform: scale(0);
+ }
+ .product:hover .uniques{
+     transform: scale(1);
+     height: 150px;
+    
+ }
+ .galleries{
+     position: absolute;
+     height: 300px;
+     background-color: white;
+     width: 220px;
+     transform: scale(0);
+ }
+ .product:hover .galleries{
+     transform: scale(1);
+ }
+ 
+ .wis{
+     letter-spacing: 1px; 
+     color: #282c3f;
+ }
+ .wis1{
+     color: white;
+      letter-spacing: 1px; 
+ }
+ .siz{
+   letter-spacing: 0.5px;
+   color: dimgrey;
+   font-weight: 300;
+ }
+ .wish{
+     overflow: hidden;
+     transition: 0.5s;
+ }
+ .wish img{
+     overflow: hidden;
+     transition: 0.5s; 
+ }
+ .wish img:hover{
+       transform: scale(1.1);
+ }
+ .del{
+     position: absolute;
+     background: linear-gradient(#ffffffd5,#ffffffec);
+     height: 30px;
+     z-index: 9;
+     width: 30px;
+     border-radius: 50%;
+     right: 10px;
+     top: 10px;
+ }
+ .frenc{
+     font-weight: 300;
+ }
+ .cart{
+    position: absolute;
+     background-color: #f16565;
+     height: 20px;
+     top: -5px;
+     right: -5px;
+     width: 20px;
+     border-radius: 50%;
+
+ }
+ .cupons{
+     height: 20px;
+     width: 50px;
+     left: 60%;
+     top: 40%;
+     background: linear-gradient(#6d6fd5df to left,#4446afba);
+     position: absolute;
+     border-radius: 2px;
+
+ }
+ .scroll-height{
+  height:300px;
+  scrollbar-color: #f5d835;
+
+}
+::-webkit-scrollbar{
+ width: 15px;
+ 
+}
+::-webkit-scrollbar-track{
+ /* background: linear-gradient(#00808073,#0000ff7b); */
+ background-color: #fcfdfe9b;
+
+}
+::-webkit-scrollbar-thumb{
+  background-color: #f16565;
+  border-radius: 30px;
+  background-clip: content-box;
+  border: 3px solid transparent;
+
+}
+ 
+.upto{
+    font-weight: bold;
+   writing-mode: sideways-lr;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: center;
+    font-size: 22px;
+    margin-top: 10px;
+}
+.news1{
+   animation: news 1s 0.5s linear infinite;   
+}
+@keyframes news {
+    from{
+        background-color: #b69243;  
+    }
+    to{
+        background-color: #f5ab0c;
+    }
+}
+.ads1{
+     height: 18px;
+     color: white;
+     width: 18px;
+     border-radius: 4px;
+     background-color: #a9abb3;
+     right: 10px;
+     top: 10px;
+}
+.dailys:hover .daily{
+    transform: scale(1);
+    box-shadow: 0px 0px 5px 2px #e4e2e2;
+    border-radius: 4px;
+}
+.daily{
+     transform: scale(0);
+}
+.rates1{
+     position: absolute;
+     background: linear-gradient(#f5f3f3b0,#ffffffb5);
+     bottom: 110px;
+     left: 10px;
+     height: 25px;
+     border-radius: 4px;
+     z-index: 999;
+     width: 70px;
+ }
+ .studio{
+     transform: scale(0);
+
+ }
+ .mystudio:hover .studio{
+      transform: scale(1);
+ }
+ .roast{
+     position: relative;
+ }
+ .roast1{
+     height: 20px;
+     width: 250px;
+     background-color: #282c3f;
+     position: absolute;
+     border: 1px solid red;
+     right: 40px;
+     top: 50px;
+ }
